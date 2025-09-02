@@ -1,0 +1,12 @@
+section{
+    display: grid;
+    grid-template-columns:1fr 1fr 1fr;
+    grid-template-columns: repeat(10,1fr);
+    border: 2px solid red
+
+}
+div{
+    height: 100px;
+    width: 100px;
+    background-color: orange
+}
